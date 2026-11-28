@@ -14,11 +14,19 @@ const projectsData: Project[] = [
   },
 
   {
-    title: 'Pelicanflow | My urbanist toolbox',
-    description: `Pelicanflow is a platform where I document my latest toolkit for urban design and urban data analysis.`,
+    title: 'Pelicanflow | My Rhino3D Plugin',
+    description: `Pelicanflow is my on-going rhino3d toolkit for urban design and urban data analysis.`,
     imgSrc: '/static/images/pelicanflow.jpg',
-    href: 'https://pelicanflowspace.vercel.app/',
+    href: 'https://pelicanflowspace.vercel.app/tools/Pelicanflow2Release',
   },
+  
+  {
+    title: 'Urban Walkability Viewer | My urbanist toolbox',
+    description: `West London webviewer is a webapp to explore london from data`,
+    imgSrc: '/static/images/Demo.gif',
+    href: 'https://pelicanflowspace.vercel.app/maps/WestLondonMap.html',
+  },
+  
 ]
 
 export default projectsData
